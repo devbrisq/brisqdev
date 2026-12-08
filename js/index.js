@@ -1,10 +1,15 @@
 {
 /* ---------- site config: fill these in before launch ---------- */
 const CONFIG={
-  APP_URL:'',            // e.g. 'https://app.getbrisq.dev' — once set, CTAs become "Get started on GitHub" and link there
-  WAITLIST_ENDPOINT:'https://api.getbrisq.dev/waitlist',  // brisq-runner API; if it's unreachable the form falls back to email
+  APP_URL:'',            // set when sign-up opens; CTAs then link there instead of opening the waitlist
+  WAITLIST_ENDPOINT:'/api/waitlist',  // Vercel Function in /api; if it can't save, the form falls back to email
   CONTACT_EMAIL:'hello@getbrisq.dev'
 };
+/* ---------- live numbers from /api/stats ---------- */
+fetch('/api/stats',{headers:{Accept:'application/json'}}).then(r=>r.ok?r.json():null).then(d=>{
+  if(!d||!d.ok)return;const n=d.waitlist|0;const el=document.getElementById('wlCount');
+  if(el&&n>=25){el.textContent=`${n.toLocaleString('en-US')} teams are already on the list.`;el.hidden=false}
+}).catch(()=>{});
 /* ---------- waitlist ---------- */
 {const wl=document.getElementById('wl'),wlb=document.getElementById('wlb'),F=document.getElementById('wlF'),E=document.getElementById('wlE'),O=document.getElementById('wlO'),M=document.getElementById('wlM'),G=document.getElementById('wlGo');
  const triggers=[...document.querySelectorAll('.nav .btn,.cta a,.inn .btn')];let last=null;
