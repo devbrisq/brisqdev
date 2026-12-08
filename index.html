@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 48 48%27%3E%3Crect width=%2748%27 height=%2748%27 rx=%2711%27 fill=%27%23a9512c%27/%3E%3Cg fill=%27none%27 stroke=%27%23f2eadc%27 stroke-width=%275.5%27 stroke-linecap=%27round%27 transform=%27translate(4 4) scale(.83)%27%3E%3Ccircle cx=%2715%27 cy=%2726%27 r=%278.5%27/%3E%3Cpath d=%27M6.5 4v22%27/%3E%3Ccircle cx=%2733%27 cy=%2722%27 r=%278.5%27/%3E%3Cpath d=%27M41.5 22v22%27/%3E%3C/g%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>brisq — CI runners that keep up with your agents</title>
+<meta name="claude:search" content="Landing page for a GitHub Actions runner service, styled like a cream paper editorial site with impressionist painted panels. Visitors read the pitch, compare per-minute prices on an interactive bar chart, drag a slider to see per-second billing savings and browse an FAQ. Similar to CI runner provider homepages.">
+<meta name="description" content="brisq runs your GitHub Actions jobs on fresh, fast Ubuntu machines and bills only the seconds they run. Switch with one line in your workflow.">
+<link rel="canonical" href="https://getbrisq.dev/">
+<meta name="theme-color" content="#dccbab">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="brisq">
+<meta property="og:title" content="brisq — CI runners that keep up with your agents">
+<meta property="og:description" content="brisq runs your GitHub Actions jobs on fresh, fast Ubuntu machines and bills only the seconds they run. Switch with one line in your workflow.">
+<meta property="og:url" content="https://getbrisq.dev/">
+<meta property="og:image" content="https://getbrisq.dev/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@brisq_dev">
+<meta name="twitter:title" content="brisq — CI runners that keep up with your agents">
+<meta name="twitter:description" content="brisq runs your GitHub Actions jobs on fresh, fast Ubuntu machines and bills only the seconds they run. Switch with one line in your workflow.">
+<meta name="twitter:image" content="https://getbrisq.dev/og.jpg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/index.css">
+<!-- Analytics: paste your Plausible / Umami / Vercel Analytics snippet here -->
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<script src="js/boot.js"></script>
+
+<nav class="nav" aria-label="Main">
+  <a class="logo" href="#top"><svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke-width="5" stroke-linecap="round"><circle cx="15" cy="26" r="8.5" stroke="currentColor"/><path d="M6.5 4v22" stroke="currentColor"/><circle cx="33" cy="22" r="8.5" stroke="var(--brick,#a9512c)"/><path d="M41.5 22v22" stroke="var(--brick,#a9512c)"/></g></svg>brisq</a>
+  <a class="l" href="try.html">Try it</a><a class="l" href="#pricing">Pricing</a>
+  <a class="l" href="#questions">FAQ</a>
+  <a class="l h" href="docs.html">Docs</a>
+  <a class="l h" href="status.html">Status</a>
+  <span class="sp"></span>
+  <a class="btn" href="#top"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg>Sign in</a>
+  <button class="mbtn" id="mb" aria-label="Open menu" aria-expanded="false" aria-controls="mm"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path class="l1" d="M3 6h14"/><path class="l2" d="M3 10h14"/><path class="l3" d="M3 14h14"/></svg></button>
+  <div class="mmenu" id="mm"><a href="try.html">Try it</a><a href="#pricing">Pricing</a><a href="#questions">FAQ</a><a href="docs.html">Docs</a><a href="status.html">Status</a></div>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <canvas class="paint" data-scene="cliff" aria-hidden="true"></canvas>
+  <div>
+    <h1>CI runners that keep up<br>with your agents.</h1>
+    <p>Fresh, fast machines for every GitHub Actions job. Swap one line, keep the rest of your workflow.</p>
+    <div class="cta">
+      <a href="#pricing"><svg width="17" height="17" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg><span data-cta>Join the waitlist</span></a>
+      <i></i>
+      <button id="agent"><span id="agentTxt">Set up with your agent</span> <span class="agi" id="agi" aria-hidden="true"><i class="c on" data-logo="claude"><span>✳</span></i><i class="x" data-logo="codex"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="8" cy="8" r="6"/><path d="M8 2c2 2 2 10 0 12M2 8c2-2 10-2 12 0M3.8 3.8c3 0 8.4 5.4 8.4 8.4M12.2 3.8c0 3-5.4 8.4-8.4 8.4"/></svg></i><i class="p" data-logo="pi"><b></b></i><i class="o" data-logo="opencode"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="2" width="10" height="12" rx="1"/><path d="M6 5h4v6H6z" fill="currentColor"/></svg></i></span></button>
+    </div>
+  </div>
+  <div class="diff">
+    <div class="hd"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3.5 1.5h6l3 3v10h-9z M9.5 1.5v3h3"/></svg>.github/workflows/ci.yml</div>
+<pre><span class="r">jobs:</span><span class="r">  build:</span><span class="r del">    runs-on: <mark>ubuntu-latest</mark></span><span class="r add">    runs-on: <mark>brisq</mark></span><span class="r">    steps:</span><span class="r">      - uses: actions/checkout@v4</span></pre>
+    <a class="tryl" href="try.html">Try it on your own repo <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<section class="trust" id="trust">
+  <h2>Runs the stack you already have <span>— no new images, no rewrites.</span><button class="pause" id="pause" aria-label="Pause logos">❚❚</button></h2>
+  <div class="rows" id="rows"></div>
+  <p class="sample">Ubuntu 24.04 with the same toolchain as GitHub’s hosted runners.</p>
+</section>
+
+<section class="wrap pain">
+  <div><h2>Agents write more code.<br>Your CI pays for it.</h2><p>Every agent opens pull requests around the clock, and every pull request runs your workflows. brisq is built for that volume: machines that start fast, cost little, and bill only the seconds they run.</p></div>
+  <div class="prev"><small>Built for jobs opened by</small><div class="co" id="co">Claude Code</div><div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div></div>
+</section>
+
+<section class="wrap"><div class="cache">
+  <div class="plate"><canvas class="paint" data-scene="stacks" aria-hidden="true"></canvas></div>
+  <h2>Warm caches, one rack<br>away from your runner.</h2>
+  <div class="chips" id="chips"><div class="cwin"><div class="crow" id="crow"></div></div><button class="cp" id="cp" aria-label="Pause">❚❚</button></div>
+  <div class="zc"><div class="ok">✓ <b>Nothing to set up.</b> Your cache steps just get faster.</div><div class="hd">.github/workflows/ci.yml</div>
+<pre><span class="k">- </span>uses: actions/setup-node@v4
+  with:
+    cache: npm
+<span class="k">- </span>run: docker pull postgres:16
+<span class="k">- </span>run: sudo apt-get install -y ffmpeg</pre></div>
+</div></section>
+
+<section class="wrap" id="pricing">
+  <div class="ph">
+    <h2>A fraction of GitHub’s price.<br><span class="mu">Billed by the second, with no subscription.</span></h2>
+    <div class="side"><b>A thousand minutes of 2-vCPU CI: $6 on GitHub, $1.20 on brisq.</b><p>Each job gets its own fresh Ubuntu 24.04 VM, sized to the label you pick. You pay a per-minute rate, counted to the second.</p></div>
+  </div>
+  <div class="pills"><span class="pill g"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="8" cy="8" r="6"/><path d="M8 8V2a6 6 0 0 1 6 6z" fill="currentColor"/></svg>5,000 free minutes every month</span><span class="pill"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="8" cy="9" r="5.5"/><path d="M8 6v3l2 1M6.5 1.5h3"/></svg>Billed by the second</span><span class="pill"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0"/></svg>No subscription</span><span class="pill"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="8" cy="8" r="6"/><path d="M4 12 12 4"/></svg>No minimum spend</span></div>
+  <div class="plans">
+    <div class="plan"><canvas class="paint" data-scene="mist" aria-hidden="true"></canvas>
+      <h3><span class="sq"></span>brisq</h3><p class="d">The everyday runner. Our lowest price at every size.</p>
+      <div class="price"><b>$0.0012</b><small>a minute<br>at 2 vCPU</small></div>
+      <div class="ro"><code>runs-on: brisq</code></div><hr><div class="vs"><b>70%</b> less than Blacksmith</div></div>
+    <div class="plan m"><canvas class="paint" data-scene="rose" aria-hidden="true"></canvas>
+      <h3><span class="sq"></span>brisq Max <span class="badge">⚡ MAX</span></h3><p class="d">Our fastest CPUs, for the jobs that block a merge.</p>
+      <div class="price"><b>$0.0024</b><small>a minute<br>at 2 vCPU</small></div>
+      <div class="ro"><code>runs-on: brisq-max</code><span style="display:inline-flex;gap:6px;align-items:center"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="8" cy="8" r="6"/><path d="M8 8V2a6 6 0 0 1 6 6z" fill="currentColor"/></svg>Uses twice the free minutes</span></div><hr><div class="vs"><b>40%</b> less than Blacksmith</div></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="card chart">
+    <div class="ctop"><div class="tabs" id="tabs"></div><span class="g lgd">brisq</span><span class="b lgd">brisq-max</span><span id="spec">2 vCPU · 8 GB</span><span class="rt">USD per minute</span></div>
+    <div class="plot" id="plot"><div class="grid" id="grid"></div><div class="bars" id="bars"></div><svg class="brk" id="brk" aria-hidden="true"></svg></div>
+    <div class="names" id="names"></div>
+    <div class="hb" id="hb"></div>
+  </div>
+  <p class="note">Per-minute list prices for Linux x64 at the same vCPU count, before any free minutes. Sample figures: confirm each provider’s current pricing before launch.</p>
+</section>
+
+<section class="wrap bill">
+  <h2>Pay for seconds, not<br>rounded-up minutes.<br><span id="saves">Saves $1,750 to $3,500</span><br>per million short jobs.</h2>
+  <div class="card sim">
+    <div class="srow top"><label for="sl">Job ends at</label><input id="sl" type="range" min="1" max="60" value="25"><span class="t" id="tv">0:25</span><span class="c">Excess paid</span></div>
+    <div id="simrows"></div>
+    <div class="foot" id="sfoot">A million jobs ending at 0:25 · 2 vCPU · each provider’s list price</div>
+  </div>
+</section>
+
+<section class="wrap qa" id="questions">
+  <h2>FAQ</h2>
+  <div>
+    <div class="q"><h3>What do I need to change?</h3><p>Only the <code>runs-on</code> line. The image matches GitHub’s Ubuntu 24.04 runner closely; for the rare tool we don’t preinstall, add one setup step and you’re done.</p></div>
+    <div class="q"><h3>Which machine sizes are there?</h3><div><p>Five, from 2 to 32 vCPUs. If you’re moving off a larger GitHub runner, pick the brisq size with the same vCPU count.</p>
+      <div class="scroll"><table><thead><tr><th>runs-on</th><th>vCPU</th><th>RAM</th><th>Per minute</th></tr></thead><tbody id="sizes"></tbody></table></div></div></div>
+    <div class="q"><h3>Where does my code run?</h3><p>In a fresh virtual machine created for that one job and destroyed when it ends. Nothing carries over between jobs except the cache you ask for.</p></div>
+    <div class="q"><h3>Can I use it on a personal account?</h3><p>Yes. Personal accounts and organizations work the same way: install the brisq GitHub App and pick the repositories it may run.</p></div>
+    <div class="q"><h3>Is there a free tier?</h3><div><p>Every account gets 5,000 free minutes a month, spent before any credit. Larger machines count faster:</p><div class="mult"><span>2 vCPU <b>1×</b></span><span>4 vCPU <b>2×</b></span><span>8 vCPU <b>4×</b></span><span>16 vCPU <b>8×</b></span><span>32 vCPU <b>16×</b></span></div></div></div>
+    <div class="q" style="margin-bottom:0"><h3>How does billing work?</h3><p>You top up prepaid credit and each job draws from it by the second. No subscription, no seat fees, no minimum. You can ask for unused credit back at any time.</p></div>
+  </div>
+</section>
+</main>
+
+<footer class="end">
+  <canvas id="topo" aria-hidden="true"></canvas>
+  <div class="inn"><h2>One line to switch.<br>One line to switch back.</h2><p>Try brisq on a single workflow and see the difference in your next run.</p><a class="btn" href="#top"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg><span data-cta>Join the waitlist</span></a></div>
+  <div class="fl">
+    <div class="r1"><span class="logo"><svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke-width="5" stroke-linecap="round"><circle cx="15" cy="26" r="8.5" stroke="currentColor"/><path d="M6.5 4v22" stroke="currentColor"/><circle cx="33" cy="22" r="8.5" stroke="var(--brick,#a9512c)"/><path d="M41.5 22v22" stroke="var(--brick,#a9512c)"/></g></svg>brisq</span><span>© 2026</span><span class="sp"></span><a href="try.html">Try it</a><a href="docs.html">Docs</a><a href="status.html">Status</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="mailto:hello@getbrisq.dev">hello@getbrisq.dev</a><a href="https://x.com/brisq_dev" rel="me noopener" target="_blank">X @brisq_dev</a></div>
+    <div class="r2"><span>Made for teams that ship with agents</span><span class="sp"></span><span>brisq 2026.12</span><span>Paintings: generated in your browser</span></div>
+  </div>
+</footer>
+
+<div class="wl" id="wl" role="dialog" aria-modal="true" aria-labelledby="wlT" aria-hidden="true">
+  <div class="wlb" id="wlb">
+    <button class="x" id="wlX" aria-label="Close">×</button>
+    <form id="wlF" novalidate>
+      <h2 id="wlT">Get early access</h2>
+      <p>We’re letting teams in a few at a time. Leave your email and we’ll send an invite when your spot opens.</p>
+      <label for="wlE">Work email</label>
+      <input id="wlE" name="email" type="email" autocomplete="email" required placeholder="you@company.com">
+      <label for="wlO">GitHub organization <span style="color:var(--mut);font-weight:400">(optional)</span></label>
+      <input id="wlO" name="github_org" type="text" autocomplete="organization" placeholder="acme"><input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+      <button class="go" id="wlGo" type="submit">Join the waitlist</button>
+      <div class="msg" id="wlM" role="status"></div>
+    </form>
+    <div class="done"><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke-width="5" stroke-linecap="round"><circle cx="15" cy="26" r="8.5" stroke="currentColor"/><path d="M6.5 4v22" stroke="currentColor"/><circle cx="33" cy="22" r="8.5" stroke="#a9512c"/><path d="M41.5 22v22" stroke="#a9512c"/></g></svg><b>You’re on the list.</b><p id="wlD">We’ll email you when your invite is ready.</p></div>
+  </div>
+</div>
+<script src="js/index.js"></script>
+</body>
+</html>
