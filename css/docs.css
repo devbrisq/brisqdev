@@ -119,3 +119,5 @@ table.t{width:100%;max-width:740px;border-collapse:collapse;font-size:14.5px;mar
 .ft .sp{flex:1}.ft a{text-decoration:none}.ft a:hover{color:var(--ink)}
 .ft .logo{color:var(--ink);font-size:22px}
 @media(max-width:900px){.ft{padding:22px 20px}.ft .sp{display:none}.ft .r{gap:8px 18px}}
+.beta{font:400 15px/1.5 var(--sans);background:#f6e9cf;border:1px solid #ead2a6;color:#5d4214;border-radius:10px;padding:10px 14px;margin:0 0 22px;max-width:720px}
+.beta a{color:#7a4a12;font-weight:500}

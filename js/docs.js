@@ -95,7 +95,7 @@ const art=document.getElementById('art'),toc=document.getElementById('toc');
 function render(){let k=location.hash.slice(1);let anchor=null;
   if(!P[k]){const owner=flat.find(f=>(P[f].toc||[]).some(t=>t[0]===k));if(owner){anchor=k;k=owner}else k='overview'}
   const p=P[k],i=flat.indexOf(k),pv=flat[i-1],nx=flat[i+1];
-  art.innerHTML=`<div class="eyebrow">${p.g.toUpperCase()}</div><h1>${p.t}</h1>${p.lead?`<p class="lead">${p.lead}</p>`:''}${p.body()}
+  art.innerHTML=`<div class="beta" role="note"><b>Private beta.</b> The brisq GitHub App opens to teams on the <a href="index.html#join">waitlist</a> first. You can already <a href="try.html">try it on your own repo</a> and read everything here.</div><div class="eyebrow">${p.g.toUpperCase()}</div><h1>${p.t}</h1>${p.lead?`<p class="lead">${p.lead}</p>`:''}${p.body()}
    <nav class="pn">${pv?`<a href="#${pv}"><small>← PREVIOUS</small><span>${navl.querySelector(`[data-k="${pv}"]`).textContent}</span></a>`:''}${nx?`<a class="nx" href="#${nx}"><small>NEXT →</small><span>${navl.querySelector(`[data-k="${nx}"]`).textContent}</span></a>`:''}</nav>`;
   toc.parentNode.classList.toggle('wide',!(p.toc&&p.toc.length));toc.innerHTML=p.toc&&p.toc.length?`<b>ON THIS PAGE</b>${p.toc.map((t,j)=>`<a href="#${t[0]}" data-a="${t[0]}" class="${j?'':'on'}">${t[1]}</a>`).join('')}`:'';
   navl.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.k===k));
