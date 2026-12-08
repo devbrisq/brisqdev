@@ -1,1 +1,1 @@
-
+BRISQ.watchPaint()
