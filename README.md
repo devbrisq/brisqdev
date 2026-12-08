@@ -58,7 +58,7 @@ Plausible / Umami / Vercel Analytics snippet there, and name the tool in `privac
 - The Status page says “Preview · Sample data” until the brisq-runner API answers at `https://api.getbrisq.dev/status.json`; then the banner shows live hosts, running and queued jobs. The charts stay sample data until you wire them to real monitoring.
 
 ### 6. Footer links
-Footers show "© 2026" and the contact email. The docs link to `github.com/brisq-dev/brisq-skills`:
+Footers show "© 2026" and the contact email. The docs link to `github.com/arcysakila18/brisqdev/tree/main/brisq-skills`:
 create that GitHub organization and push the `brisq-skills` folder there (or change the link).
 
 ## Deploying on Vercel
