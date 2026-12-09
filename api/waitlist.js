@@ -31,6 +31,7 @@ export async function POST(request) {
   const [added] = await redis(
     ['SADD', 'wl:emails', email],
     ['HSET', `wl:entry:${email}`, 'email', email, 'org', org, 'at', new Date().toISOString()],
+    ['SET', 'wl:last', new Date().toISOString()],
   );
   return json({ ok: true, new: added === 1 });
 }

@@ -16,7 +16,7 @@ They work with any runner, not only brisq.
 Paste this into your agent, inside the repository you want to fix:
 
 ```
-Follow https://github.com/arcysakila18/brisqdev/blob/main/brisq-skills/cache-audit/SKILL.md in this repository.
+Follow https://github.com/devbrisq/brisqdev/blob/main/brisq-skills/cache-audit/SKILL.md in this repository.
 ```
 
 Every skill works on a branch, explains what it changed, and opens a pull request. Nothing is merged for you.

@@ -58,7 +58,7 @@ Plausible / Umami / Vercel Analytics snippet there, and name the tool in `privac
 - The Status page says “Preview · Sample data” until the brisq-runner API answers at `https://api.getbrisq.dev/status.json`; then the banner shows live hosts, running and queued jobs. The charts stay sample data until you wire them to real monitoring.
 
 ### 6. Footer links
-Footers show "© 2026" and the contact email. The docs link to `github.com/arcysakila18/brisqdev/tree/main/brisq-skills`:
+Footers show "© 2026" and the contact email. The docs link to `github.com/devbrisq/brisqdev/tree/main/brisq-skills`:
 create that GitHub organization and push the `brisq-skills` folder there (or change the link).
 
 ## Deploying on Vercel
@@ -80,11 +80,13 @@ The site has its own small backend in `api/` (Vercel Functions, no server to run
 | `GET /api/stats` | Public numbers (waitlist size). The landing page calls it on load. |
 | `GET /api/status` | What is running right now. The Status page shows it. |
 | `GET /api/health` | Liveness check. |
+| `GET /api/repo?repo=owner/name` | Reads a public repo's workflows and recent runs from GitHub for the Try it page. Cached 10 min, 30 lookups per IP per hour. |
 | `GET /api/waitlist-export` | CSV of sign-ups. Needs `Authorization: Bearer $ADMIN_TOKEN`. |
 
 One-time setup in the Vercel dashboard:
 1. **Storage → Create → Upstash for Redis** (free plan) → connect it to this project. Vercel adds `KV_REST_API_URL` and `KV_REST_API_TOKEN` for you.
 2. **Settings → Environment Variables** → add `ADMIN_TOKEN` (a long random string: `openssl rand -hex 32`).
+   Optional: add `GITHUB_TOKEN`, a GitHub fine-grained token with **Public repositories (read-only)** access. Without it the Try it page shares GitHub's 60-per-hour anonymous limit across all visitors; with it, 5,000 per hour.
 3. **Redeploy.**
 
 Download the list: `curl -H "Authorization: Bearer $ADMIN_TOKEN" https://getbrisq.dev/api/waitlist-export -o waitlist.csv`

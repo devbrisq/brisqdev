@@ -200,6 +200,16 @@ function parseRepo(s) {
 async function loadRepo({ owner, name }, step) {
   const full = `${owner}/${name}`;
   step(0);
+  // 1) brisq's own API (cached, higher GitHub limits). 2) If it isn't there, ask GitHub directly.
+  try {
+    const r = await fetch(`/api/repo?repo=${encodeURIComponent(full)}`, { headers: { Accept: 'application/json' } });
+    if (r.ok) { const d = await r.json(); if (d.ok) { step(1); step(2); return d; } }
+    else if (r.status === 404) {
+      const d = await r.json().catch(() => ({}));
+      if (d.error === 'no_workflows') throw new GhError('empty', `<b>${esc(full)}</b> has no GitHub Actions workflows on its default branch.`);
+      if (d.error === 'not_found') throw new GhError('notfound', `We couldn’t find <b>${esc(full)}</b>. Check the spelling. If it’s private, use “Paste a workflow”.`);
+    }
+  } catch (e) { if (e instanceof GhError) throw e; }
   let info;
   try { info = await gh(`/repos/${full}`); }
   catch (e) { if (e.kind === 'notfound') throw new GhError('notfound', `We couldn’t find <b>${esc(full)}</b>. Check the spelling. If it’s private, use “Paste a workflow”.`); throw e; }

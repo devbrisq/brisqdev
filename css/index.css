@@ -236,3 +236,5 @@ input[type=range]{width:100%;accent-color:var(--green);height:28px}
 .wlb .done b{display:block;font:400 28px var(--serif);margin:8px 0}
 .diff .tryl{display:flex;justify-content:space-between;align-items:center;padding:9px 18px;border-top:1px solid var(--line);font:500 13px/1.4 Inter,system-ui,sans-serif;color:var(--ink);text-decoration:none;transition:background .2s}
 .diff .tryl:hover{background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.hero .tryhero{display:inline-block;margin-top:20px;font:500 15px/1.4 Inter,system-ui,sans-serif;color:var(--ink,#2a211b);text-decoration:underline;text-decoration-color:rgba(42,33,27,.35);text-underline-offset:4px}
+.hero .tryhero:hover{text-decoration-color:currentColor}
