@@ -222,17 +222,3 @@ document.querySelectorAll('.rh,.rb').forEach(el=>io.observe(el));
 setTimeout(()=>document.querySelectorAll('.rh,.rb').forEach(el=>{const r=el.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)el.classList.add('in')}),1200);
 }
 
-// Footer contract-address copy button
-(() => {
-  const b = document.getElementById('fcopy'); if (!b) return;
-  b.addEventListener('click', async () => {
-    let ok = false;
-    try { await navigator.clipboard.writeText(b.dataset.ca); ok = true; } catch {
-      const ta = Object.assign(document.createElement('textarea'), { value: b.dataset.ca });
-      ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select();
-      try { ok = document.execCommand('copy'); } catch {} ta.remove();
-    }
-    b.textContent = ok ? 'Copied' : 'Select and copy'; b.classList.toggle('ok', ok);
-    setTimeout(() => { b.textContent = 'Copy'; b.classList.remove('ok'); }, 1800);
-  });
-})();

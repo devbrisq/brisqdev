@@ -37,5 +37,3 @@ Don't assume every tool that GitHub-hosted runners preinstall is there. If a ste
 - Try it on a public repo: https://getbrisq.dev/try.html
 - Contact: hello@getbrisq.dev · X: https://x.com/brisq_dev
 
-## Token
-- $BRISQ on Elysium Chain, contract 0x9bcd548514de540e233411956e6145f408267d92 (https://getbrisq.dev/token.html). Separate from the runner service.
