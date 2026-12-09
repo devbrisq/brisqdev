@@ -82,10 +82,10 @@ all();BRISQ.watchPaint();
     const r=await fetch('/api/status',{signal:c.signal,headers:{Accept:'application/json'}});if(!r.ok)return;const d=await r.json();
     const box=document.getElementById('preview'),txt=document.getElementById('previewTxt'),pill=document.getElementById('pillTxt');
     const at=new Date(d.at).toISOString().slice(11,19)+' UTC';
-    if(d.runners==='live'&&d.runner){const x=d.runner;box.classList.add('live');
+    if(d.runners==='live'&&d.runner){const x=d.runner;box.classList.add('is-live');
       txt.innerHTML=`<b>Live</b> · ${x.hostsOnline} runner host${x.hostsOnline===1?'':'s'} online (${x.vcpuOnline} vCPU) · ${x.running} running · ${x.queued} queued · checked ${at}. Charts below are still sample data.`;
       pill.textContent=x.ok?'All systems running':'Runners offline';return}
-    box.classList.add('live');
+    box.classList.add('is-live');
     txt.innerHTML=`<b>Live</b> · website ${d.site} · API ${d.api}${d.store==='up'?' · waitlist database up':''} · runners: private beta, not public yet · checked ${at}. Charts below are sample data until runners launch.`;
     pill.textContent='Website & API up';
   }catch(_){}})();

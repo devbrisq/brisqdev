@@ -102,4 +102,4 @@ td.n,th.n{text-align:right;white-space:nowrap}
 
 h1.sl{margin:0;font-weight:400;font-family:inherit;line-height:inherit}
 .notice#preview{background:#f6e9cf;border-color:#ead2a6;color:#5d4214}
-.notice#preview.live{background:#e3ecd2;border-color:#c7d8ac;color:#2f5216}
+.notice#preview.is-live{background:#e3ecd2;border-color:#c7d8ac;color:#2f5216}
