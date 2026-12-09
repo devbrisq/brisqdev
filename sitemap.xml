@@ -6,5 +6,6 @@
   <url><loc>https://getbrisq.dev/terms.html</loc><priority>0.3</priority></url>
   <url><loc>https://getbrisq.dev/privacy.html</loc><priority>0.3</priority></url>
   <url><loc>https://getbrisq.dev/try.html</loc></url>
+  <url><loc>https://getbrisq.dev/token.html</loc><priority>0.5</priority></url>
   <url><loc>https://getbrisq.dev/skills/</loc></url>
 </urlset>
